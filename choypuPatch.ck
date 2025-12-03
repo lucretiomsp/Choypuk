@@ -2,8 +2,8 @@
 
 Performance p;
 
-spork~ p.incrementTransportStep();
-
+// spork~ p.incrementTransportStep();
+<<< Performance.seqs >>>;
 while (true)
 {
     //do nothing

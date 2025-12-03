@@ -1,5 +1,7 @@
+
 public class Performance {
     
+    static Sequencer seqs[];
     0 => int transportStep;
     135 => float bpm;
     (60.0 / bpm / 4.0) => float freq;
@@ -11,7 +13,7 @@ public class Performance {
 
     // member functions
 
-    fun incrementTransportStep() {
+    fun void incrementTransportStep() {
         while (true) 
         {
         transportStep + 1 => transportStep;
@@ -19,4 +21,36 @@ public class Performance {
         freq::second => now;
         }
     }
+   
+     
+
+}
+
+
+
+
+//// ########################
+
+// SEQUENCER CLASS.  ########
+
+//   ########################
+
+public class Sequencer
+{
+ 
+ string seqKey;
+ int gates [];
+ float notes[];
+ float durations [];
+ 0 => int noteIndex;
+ 
+ // constructor
+ fun Sequencer() {
+
+ }
+ // member Functions
+ fun void to(string seqKey) {
+    this @=> Performance.seqs[seqKey];
+ }
+
 }
